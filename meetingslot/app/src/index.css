@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MeetingSlot uses its own CSS-in-JS for the editorial aesthetic.
+   Tailwind is available for utility classes in components if needed. */
