@@ -278,7 +278,6 @@ function isSameDay(a:Date,b:Date){return a.getFullYear()===b.getFullYear()&&a.ge
 // STYLES
 // ═══════════════════════════════════════════════════════════
 const STYLES = `
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap');
 :root {
   --ink:#1A1A1A;--ink-light:#555;--ink-muted:#999;--bg:#FAFAF8;--bg-panel:#FFF;--bg-hover:#F5F5F2;--bg-selected:#F0EDE8;
   --border:#E5E2DC;--border-light:#EDEBE6;--accent:#2D5A3D;--accent-light:#E8F0EB;
