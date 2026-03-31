@@ -302,7 +302,7 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 .ms-nav-item.active .ms-nav-icon{opacity:1;}
 .ms-sidebar-footer{margin-top:auto;padding:12px 18px;border-top:1px solid var(--border-light);}
 .ms-lang-toggle{display:flex;border:1px solid var(--border);}
-.ms-lang-btn{flex:1;padding:4px;font-size:10px;font-weight:600;background:none;border:none;cursor:pointer;color:var(--ink-muted);transition:all .1s;font-family:var(--font-body);letter-spacing:.3px;}
+.ms-lang-btn{flex:1;padding:8px 4px;font-size:10px;font-weight:600;background:none;border:none;cursor:pointer;color:var(--ink-muted);transition:all .1s;font-family:var(--font-body);letter-spacing:.3px;}
 .ms-lang-btn.active{background:var(--ink);color:white;}
 
 .ms-main{flex:1;display:flex;flex-direction:column;overflow:hidden;min-width:0;}
@@ -328,7 +328,7 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 .ms-chip-remove:hover{color:var(--red);}
 
 .ms-dept-quick{display:flex;gap:3px;margin-bottom:8px;flex-wrap:wrap;}
-.ms-dept-quick-btn{padding:2px 7px;font-size:9px;font-weight:600;font-family:var(--font-body);background:none;border:1px solid var(--border);color:var(--ink-muted);cursor:pointer;transition:all .1s;letter-spacing:.2px;text-transform:uppercase;}
+.ms-dept-quick-btn{padding:6px 10px;font-size:9px;font-weight:600;font-family:var(--font-body);background:none;border:1px solid var(--border);color:var(--ink-muted);cursor:pointer;transition:all .1s;letter-spacing:.2px;text-transform:uppercase;}
 .ms-dept-quick-btn:hover{border-color:var(--ink);color:var(--ink);}
 
 .ms-dropdown{position:relative;}
@@ -391,7 +391,7 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 .ms-cal-nav-btn:hover{border-color:var(--ink);color:var(--ink);}
 .ms-cal-nav-btn.today{font-weight:600;}
 .ms-cal-participants{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:12px;}
-.ms-cal-p-btn{padding:2px 6px;font-size:10px;font-weight:600;font-family:var(--font-body);background:none;border:1px solid var(--border);color:var(--ink-light);cursor:pointer;transition:all .1s;}
+.ms-cal-p-btn{padding:6px 8px;font-size:10px;font-weight:600;font-family:var(--font-body);background:none;border:1px solid var(--border);color:var(--ink-light);cursor:pointer;transition:all .1s;}
 .ms-cal-p-btn.active{color:white;border-color:transparent;}
 
 .ms-cal-slots-banner{margin-bottom:10px;padding:7px 10px;background:var(--accent-light);border:1px solid rgba(45,90,61,.2);font-size:11px;font-weight:600;color:var(--accent);display:flex;align-items:center;gap:6px;}
@@ -917,7 +917,7 @@ export default function App(){
                     <div><label className="ms-label">{t("search.duration")}</label>
                       <div style={{display:"flex",gap:4,marginBottom:5,flexWrap:"wrap"}}>
                         {[15,30,45,60,90,120].map(m=>(
-                          <button key={m} onClick={()=>setDuration(m)} style={{padding:"2px 7px",fontSize:10,fontWeight:duration===m?700:500,fontFamily:"var(--font-body)",border:"1px solid "+(duration===m?"var(--ink)":"var(--border)"),background:duration===m?"var(--ink)":"none",color:duration===m?"white":"var(--ink-light)",cursor:"pointer",transition:"all .1s"}}>
+                          <button key={m} onClick={()=>setDuration(m)} style={{padding:"8px 10px",fontSize:10,fontWeight:duration===m?700:500,fontFamily:"var(--font-body)",border:"1px solid "+(duration===m?"var(--ink)":"var(--border)"),background:duration===m?"var(--ink)":"none",color:duration===m?"white":"var(--ink-light)",cursor:"pointer",transition:"color .1s, border-color .1s, background .1s"}}>
                             {m<60?m+"m":m===60?"1h":m===90?"1.5h":m/60+"h"}
                           </button>
                         ))}
