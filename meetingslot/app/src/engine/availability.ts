@@ -143,6 +143,7 @@ function scoreSlot(
     availableParticipants: available,
     unavailableParticipants: unavailable,
     score,
+    warnings: [],
   }
 }
 

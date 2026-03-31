@@ -20,7 +20,7 @@ export interface CalendarEvent {
   start: Date
   end: Date
   isAllDay: boolean
-  visibility: 'public' | 'private' | 'free'
+  visibility?: 'public' | 'private' | 'free'
   type: EventType
 }
 
@@ -94,6 +94,12 @@ export interface DateExclusion {
 }
 
 export type Locale = 'es' | 'en'
+export type View = 'search' | 'calendar' | 'people' | 'settings'
+
+export interface ParticipantSelection {
+  personId: string
+  required: boolean
+}
 
 export const DEFAULT_FILTERS: MeetingFilters = {
   workingDaysOnly: true,
