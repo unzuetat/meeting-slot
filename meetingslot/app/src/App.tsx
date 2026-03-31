@@ -455,7 +455,12 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 @keyframes fadeIn{from{opacity:0;transform:translateY(5px);}to{opacity:1;transform:translateY(0);}}
 .ms-result-card:nth-child(1){animation-delay:0s;}.ms-result-card:nth-child(2){animation-delay:.03s;}.ms-result-card:nth-child(3){animation-delay:.06s;}.ms-result-card:nth-child(4){animation-delay:.09s;}.ms-result-card:nth-child(5){animation-delay:.12s;}.ms-result-card:nth-child(6){animation-delay:.15s;}.ms-result-card:nth-child(7){animation-delay:.18s;}.ms-result-card:nth-child(8){animation-delay:.21s;}
 
+*:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
+button:focus:not(:focus-visible),input:focus:not(:focus-visible),select:focus:not(:focus-visible){outline:none;}
+
 ::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:transparent;}::-webkit-scrollbar-thumb{background:var(--border);}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}}
 
 @media(max-width:960px){
   .ms-sidebar{width:52px;min-width:52px;padding:14px 0;}
