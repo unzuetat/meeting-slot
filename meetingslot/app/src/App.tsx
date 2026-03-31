@@ -292,7 +292,7 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 
 .ms-sidebar{width:210px;min-width:210px;background:var(--bg-panel);border-right:1px solid var(--border);display:flex;flex-direction:column;padding:24px 0;transition:width .2s;}
 .ms-logo{padding:0 18px;margin-bottom:4px;}
-.ms-logo h1{font-family:var(--font-display);font-size:19px;font-weight:600;letter-spacing:-.5px;}
+.ms-logo h1{font-family:var(--font-display);font-size:22px;font-weight:600;letter-spacing:-.5px;}
 .ms-logo p{font-size:10px;color:var(--ink-muted);margin-top:2px;letter-spacing:.3px;text-transform:uppercase;}
 .ms-nav{margin-top:24px;display:flex;flex-direction:column;gap:1px;padding:0 8px;}
 .ms-nav-item{display:flex;align-items:center;gap:9px;padding:8px 10px;font-size:13px;font-weight:500;color:var(--ink-light);cursor:pointer;transition:all .1s;border:none;background:none;width:100%;text-align:left;font-family:var(--font-body);}
