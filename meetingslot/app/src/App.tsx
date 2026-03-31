@@ -405,13 +405,13 @@ body{font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-
 .ms-cal-time{background:var(--bg-panel);padding:1px 4px;font-size:9px;color:var(--ink-muted);text-align:right;height:40px;display:flex;align-items:flex-start;justify-content:flex-end;}
 .ms-cal-cell{background:var(--bg-panel);height:40px;position:relative;overflow:hidden;}
 .ms-cal-cell.holiday-cell{background:var(--red-light);}
-.ms-cal-event{position:absolute;left:1px;right:1px;font-size:7px;font-weight:600;padding:1px 2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:2;line-height:1.2;}
+.ms-cal-event{position:absolute;left:1px;right:1px;font-size:9px;font-weight:600;padding:2px 3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;z-index:2;line-height:1.2;}
 .ms-cal-event.busy{background:#E8D8D8;color:var(--red);}
 .ms-cal-event.tentative{background:#FFF8E7;color:var(--amber);border:1px dashed var(--amber);}
 .ms-cal-event.outOfOffice{background:#E8E0F0;color:#6B3D9A;}
 
 .ms-cal-slot-hl{position:absolute;left:0;right:0;background:var(--slot-highlight);border-left:2px solid var(--slot-border);z-index:1;display:flex;align-items:center;justify-content:center;}
-.ms-cal-slot-lbl{font-size:7px;font-weight:700;color:var(--accent);letter-spacing:.2px;}
+.ms-cal-slot-lbl{font-size:9px;font-weight:700;color:var(--accent);letter-spacing:.2px;}
 
 .ms-cal-legend{display:flex;gap:14px;margin-top:10px;padding:8px 0;border-top:1px solid var(--border-light);flex-wrap:wrap;}
 .ms-cal-legend-item{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--ink-light);}
